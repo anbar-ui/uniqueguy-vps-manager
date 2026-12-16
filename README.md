@@ -16,8 +16,7 @@ Everything is controlled from three places with the same power: the **terminal m
 Run this single command as root on your VPS — everything else happens automatically:
 
 ```bash
-export GH_REPO=anbar-ui/uniqueguy-vps-manager GH_TOKEN=YOUR_GITHUB_PAT
-curl -fsSL -H "Authorization: token $GH_TOKEN" https://raw.githubusercontent.com/anbar-ui/uniqueguy-vps-manager/main/install.sh -o install.sh && sudo -E bash install.sh
+curl -fsSL https://raw.githubusercontent.com/anbar-ui/uniqueguy-vps-manager/main/install.sh -o install.sh && sudo -E bash install.sh
 ```
 
 The script asks for your domain itself. After the install, use `vpsmenu` for the menu and `vpsupdate` for updates.
