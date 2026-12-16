@@ -255,4 +255,4 @@ MIT License — see the [LICENSE](LICENSE) file.
 
 ---
 
-**UniqueGuy VPS Manager · [anbar-ui/uniqueguy-vps-manager](https://github.com/anbar-ui/uniqueguy-vps-manager)** (based on [SnzLabs/vps-manager-suite](https://github.com/SnzLabs/vps-manager-suite))
+**UniqueGuy VPS Manager · [anbar-ui/uniqueguy-vps-manager](https://github.com/anbar-ui/uniqueguy-vps-manager)**
